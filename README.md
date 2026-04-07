@@ -104,7 +104,3 @@ ORDER BY monetary DESC;
 - Dashboard design — charts, metric cards, business insights
 - PostgreSQL + pgAdmin
 
-## Author
-**[Your Name]**  
-Aspiring Data Analyst  
-[LinkedIn Profile URL] | [GitHub Profile URL]
