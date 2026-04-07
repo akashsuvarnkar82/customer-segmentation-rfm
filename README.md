@@ -4,7 +4,7 @@
 This project segments 5,360 customers from a real UK e-commerce dataset using RFM (Recency, Frequency, Monetary) analysis. The goal is to identify high-value customers, at-risk customers, and lost customers to enable targeted marketing strategies.
 
 ## Dashboard Preview
-![Dashboard Preview](dashboard_preview.jpg)
+![Dashboard Preview](dashboard_preview.JPG)
 
 ## Key Findings
 - **Champions (24%)** — 1,309 customers with avg spend of ~£9,000. These are the most valuable customers and should be rewarded with loyalty programs.
@@ -30,7 +30,7 @@ This project segments 5,360 customers from a real UK e-commerce dataset using RF
 1. Removed rows with blank Customer ID (~25% of raw data)
 2. Removed cancelled orders (Invoice starting with "C")
 3. Removed negative and zero quantity rows
-4. Added `TotalPrice = Quantity × UnitPrice` column
+4. Added `TotalPrice = Quantity × Price` column
 5. Fixed date formatting for SQL import
 6. Final clean dataset: ~379,000 rows
 
